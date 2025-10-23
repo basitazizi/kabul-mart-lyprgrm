@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kabul Mart — Receipt Points</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated background canvas -->
+  <canvas id="bg"></canvas>
+
+  <header class="nav">
+    <div class="brand">
+      <img src="assets/logo.jpg" alt="Kabul Mart logo">
+      <div class="brand-text">
+        <span class="tiny">FASHION • CARPET • KITCHENWARE</span>
+        <h1 id="brandName" contenteditable="true" spellcheck="false" title="Click to rename">Kabul Mart</h1>
+      </div>
+    </div>
+    <button id="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <main class="hero">
+    <section class="card glass">
+      <h2>Every purchase earns your rewards<span class="accent"></span></h2>
+      <p class="lead">Scan your receipt and earn <strong>1 point per $1</strong>. Redeem for exclusive <em>member‑only</em> drops and discounts.</p>
+
+      <div class="actions">
+        <button class="btn primary" id="scanBtn">📷 Scan your receipt</button>
+        
+      </div>
+
+      
+
+      
+      </div>
+
+      <div id="result" class="result" role="status"></div>
+    </section>
+
+    <section class="earn card glass steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Scan</h3>
+        <p>Use your receipt to start.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Earn</h3>
+        <p>Every dollar adds 1 point.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Redeem</h3>
+        <p>Turn points into in‑store credit at checkout.</p>
+      </div>
+    </section>
+
+
+    <section class="perks">
+      <div class="perk">
+        <div class="icon diamond"></div>
+        <h3>Clean & Minimal</h3>
+        <p>Modern interface, smooth motion, built for phones first.</p>
+      </div>
+      <div class="perk">
+        <div class="icon shield"></div>
+        <h3>Secure</h3>
+        <p>Signed receipts prevent tampering. One claim per transaction.</p>
+      </div>
+      <div class="perk">
+        <div class="icon spark"></div>
+        <h3>Fast Rewards</h3>
+        <p>Every dollar = 1 point. Redeem straight from your phone.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating logo motif -->
+  <div class="motif m1"></div>
+  <div class="motif m2"></div>
+  <div class="motif m3"></div>
+
+  <!-- Bottom ribbon -->
+
+  <div class="rights">© <span id="yr"></span> Kabul Mart. All rights reserved.</div>
+
+  <footer class="ribbon">
+    <div class="ribbon-track">
+      <span>REWARDS • NEW DROPS • MEMBER PRICES • </span>
+      <span>REWARDS • NEW DROPS • MEMBER PRICES • </span>
+      <span>REWARDS • NEW DROPS • MEMBER PRICES • </span>
+    </div>
+  </footer>
+
+  <!-- Camera modal (mock, replace with real QR scanner later) -->
+  <dialog id="cameraDialog">
+    <div class="modal">
+      <h3>Scan receipt</h3>
+      <p class="muted">Demo camera: select a receipt photo. In production, hook up a QR/Barcode scanner.</p>
+      <input id="photoInput" type="file" accept="image/*" capture="environment">
+      <div class="right mt">
+        <button class="btn" id="closeCam">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
